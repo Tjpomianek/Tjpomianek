@@ -45,10 +45,6 @@ Built an interactive dashboard mapping 23,000+ Oregon wildfires (2000–2022) by
 Implemented tweet posting and timeline retrieval in SQLite, then reimplemented both in Redis using sorted sets and pipelining. Redis raised posting throughput from 2,393 to 5,386 calls/sec (2.3x) and timeline retrieval from 2,537 to 5,645 calls/sec (2.2x).
 *Python, SQLite, Redis*
 
-#### [Global Mental Health and GDP](https://github.com/KeltcherNeil/GDP_vs_mental_health) (team project)
-Built an interactive website with Neil Keltcher and Bryan Ma comparing the prevalence of five mental health disorders across 196 countries (1990–2019) with national GDP. I worked on the site's visualizations, including an interactive choropleth map of disorder prevalence by country with a selector for each disorder. We found only a slight positive correlation between GDP and prevalence.
-*Python, pandas, Altair, Matplotlib, GeoPandas*
-
 ---
 
 ### Interests
